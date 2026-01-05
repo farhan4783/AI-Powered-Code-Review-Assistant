@@ -24,7 +24,6 @@ python main.py
 ### Web Version
 ```bash
 pip install -r requirements.txt
-export OPENAI_API_KEY=your_openai_api_key_here  # Set your OpenAI API key
 python web_app.py
 ```
-Then open http://localhost:5000 in your browser to practice Python coding with AI feedback.
+Then open http://localhost in your browser to practice Python coding with AI feedback.
